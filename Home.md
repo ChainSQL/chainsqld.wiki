@@ -7,6 +7,6 @@ Chainsql平台相关的技术问题，可以到官方技术交流群讨论。
 ![PeerSafe](/ChainSQL/chainsqld/raw/master/images/peersafe.jpg)
 
 ## 快速上手
-- [Chainsql安装部署](/ChainSQL/chainsqld/raw/master/doc/manual/deploy)
-- [Chainsql设计文档](/ChainSQL/chainsqld/raw/master/doc/ChainSQLDesign.md)
-- [Chainsql行级控制功能文档](/ChainSQL/chainsqld/raw/master/doc/RecordLevel.md)
+- [Chainsql安装部署](https://github.com/ChainSQL/chainsqld/blob/master/doc/manual/deploy)
+- [Chainsql设计文档](https://github.com/ChainSQL/chainsqld/blob/master/doc/ChainSQLDesign.md)
+- [Chainsql行级控制功能文档](https://github.com/ChainSQL/chainsqld/blob/master/doc/RecordLevel.md)
