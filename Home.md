@@ -10,7 +10,7 @@ PeerSafe微信公众号的二维码：
 
 ## 快速上手
 - [Chainsql各平台编译](https://github.com/ChainSQL/chainsqld/tree/master/Builds)
-- [Chainsql安装部署](https://github.com/ChainSQL/chainsqld/blob/master/doc/manual/deploy.md)
-- [Chainsql基础知识](https://github.com/ChainSQL/chainsqld/blob/master/doc/ChainsqlBase.md)
-- [Chainsql设计文档](https://github.com/ChainSQL/chainsqld/blob/master/doc/ChainSQLDesign.md)
-- [Chainsql行级控制功能文档](https://github.com/ChainSQL/chainsqld/blob/master/doc/RecordLevel.md)
+- [Chainsql安装部署](http://docs.chainsql.net/tutorial/deploy.html)
+- [Chainsql基础知识](http://docs.chainsql.net/tutorial/commonSense.html)
+- [Chainsql设计文档](http://docs.chainsql.net/theory/tableDesign.html)
+- [Chainsql行级控制功能文档](http://docs.chainsql.net/functions/recordLevel.html)
